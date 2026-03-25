@@ -1,0 +1,21 @@
+body{
+    background-color:#85d211;
+}
+a#dykertgc{
+    text-decoration: none;
+}
+a#dykertgc:hover{
+    text-decoration: underline;
+}
+a#dyker{
+    text-decoration: none;
+}
+a#dyker:hover{
+    text-decoration: underline;
+}
+a#register{
+    text-decoration: none;
+}
+a#register:hover{
+    text-decoration: underline;
+}

@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.form-container{
+    background: rgb(255, 0, 0);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+    width: 320px;
+    text-align: center;
+}
+h2{
+    color: #fff;
+    margin-bottom: 20px;
+}
+.input-box{
+    position: relative;
+    margin: 20px 0;
+}
